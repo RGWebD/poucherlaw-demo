@@ -192,6 +192,9 @@ p{margin:0 0 1em}
 .portrait{margin:0;justify-self:center;width:min(100%,300px)}
 .portrait img{border-radius:999px 999px 18px 18px;border:8px solid #fff;outline:2px solid var(--gold);outline-offset:6px;box-shadow:var(--sh)}
 .portrait figcaption{text-align:center;font:600 .8rem var(--cap);letter-spacing:.14em;text-transform:uppercase;margin-top:16px;color:var(--oak)}
+.phero .btn.lt:not(.ghost){background:var(--oak);border-color:var(--oak);color:#fff}.phero .btn.lt.ghost{color:var(--oak);border-color:var(--oak)}
+.phero.vet{background:var(--navy);color:#fff;padding-bottom:110px}.phero.vet h1{color:#fff}.phero.vet h1 em{color:var(--gold-l)}.phero.vet .kick{color:var(--gold-l)}.phero.vet .lead,.phero.vet .crumbs,.phero.vet .mute{color:#C3CCDE}.phero.vet .crumbs a{color:#fff}
+.phero.vet .btn.lt:not(.ghost){background:var(--gold-l);border-color:var(--gold-l);color:var(--oak)}.phero.vet .btn.lt.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
 /* practice areas */
 .pa-list{display:grid;gap:24px}
 .pa{display:grid;grid-template-columns:110px minmax(0,1fr);gap:28px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:34px;scroll-margin-top:100px}
