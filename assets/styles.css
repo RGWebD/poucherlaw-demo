@@ -280,11 +280,11 @@ p{margin:0 0 1em}
 /* intro: the gate swings open */
 .veil{position:fixed;inset:0;z-index:200;background:var(--cream);display:grid;place-items:center;perspective:1400px;transition:opacity .7s .9s,visibility .7s .9s}
 .veil.gone{opacity:0;visibility:hidden;pointer-events:none}
-.gate-frame{position:relative;width:min(560px,82vw);height:min(620px,72vh);border-radius:999px 999px 0 0;background:#2A3A33;border:14px solid #FBF8F1;box-shadow:0 0 0 2px var(--gold),0 40px 80px -30px rgba(0,0,0,.45);overflow:hidden}
+.gate-frame{position:relative;width:min(560px,82vw);height:min(620px,72vh);border-radius:999px 999px 0 0;background:#2A3A33 url(img/gate-garden-600.webp) center 75%/cover;border:14px solid #FBF8F1;box-shadow:0 0 0 2px var(--gold),0 40px 80px -30px rgba(0,0,0,.45);overflow:hidden}
 .gate-sign{position:absolute;z-index:3;left:50%;top:22%;translate:-50% 0;background:#FBF8F1;border:2px solid #2B2B2B;padding:10px 18px;text-align:center;font-family:var(--cap);color:#222;white-space:nowrap;box-shadow:0 6px 14px -6px rgba(0,0,0,.4);transition:opacity .4s .25s}
 .gate-sign span{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}.gate-sign b{font-size:clamp(.9rem,2.6vw,1.2rem);font-weight:700;letter-spacing:.04em}
-.doors{position:absolute;inset:0;display:flex}
-.door{flex:1;position:relative;background:repeating-linear-gradient(90deg,#F7F3EA 0 30px,#D9D2C4 30px 32px);transition:transform 1.4s cubic-bezier(.65,0,.25,1)}
+.doors{position:absolute;inset:0;display:flex;perspective:1100px}
+.door{flex:1;position:relative;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);backface-visibility:visible;background:repeating-linear-gradient(90deg,#F7F3EA 0 30px,#D9D2C4 30px 32px);transition:transform 1.5s cubic-bezier(.5,.05,.3,1)}
 .door.l{transform-origin:left center}.door.r{transform-origin:right center}
 .strap{position:absolute;left:8%;right:8%;height:12px;background:#2E2E2E;border-radius:6px}.strap.a{top:44%}.strap.b{top:80%}
 .door.l .strap{right:-2px}.door.r .strap{left:-2px}
