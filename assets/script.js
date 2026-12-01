@@ -11,8 +11,12 @@ function status(){const n=etNow(),h=H[n.day];let st,t;
  $$('.hours tr,.week li').forEach(r=>r.classList.toggle('today',+r.dataset.d===n.day));
  $$('.hchart').forEach(c=>{$$('.col',c).forEach(col=>col.classList.toggle('today',+col.dataset.d===n.day));const A=+c.dataset.a,B=+c.dataset.b;$$('.now',c).forEach(x=>x.remove());const col=$(`.col[data-d="${n.day}"]`,c);if(col&&H[n.day]&&n.min>=A&&n.min<=B){const e=d.createElement('i');e.className='now';e.style.setProperty('--n',((n.min-A)/(B-A)*100).toFixed(2)+'%');col.appendChild(e)}})}
 status();setInterval(status,60000);
+/* text size (A / A+ / A++), saved for the next visit */
+function setFs(k){root.classList.remove('fs1','fs2');if(k>0)root.classList.add('fs'+k);$$('[data-fs]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.fs===k));try{localStorage.setItem('poucher-fs',k)}catch(e){}}
+const root=d.documentElement;let fs0=0;try{fs0=+(localStorage.getItem('poucher-fs')||0)}catch(e){}setFs(fs0);
+$$('[data-fs]').forEach(b=>b.addEventListener('click',()=>setFs(+b.dataset.fs)));
 /* header, progress, mobile bar */
-const hdr=$('.hdr'),mbar=$('.mbar'),root=d.documentElement;let tk=false;
+const hdr=$('.hdr'),mbar=$('.mbar');let tk=false;
 function onScroll(){const y=scrollY,h=root.scrollHeight-innerHeight;hdr&&hdr.classList.toggle('solid',y>20);mbar&&mbar.classList.toggle('show',y>innerHeight*.5);root.style.setProperty('--p',h>0?(y/h).toFixed(4):0);tk=false}
 addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
 /* mobile nav */

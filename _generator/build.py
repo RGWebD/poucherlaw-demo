@@ -33,9 +33,9 @@ def header(cur):
     items=''.join(f'<a href="{f}"'+(' aria-current="page"' if f==cur else '')+f'>{t}</a>' for f,t in NAV)
     return f'''<a class="skip" href="#main">Skip to content</a><div class="prog" aria-hidden="true"></div>
 <header class="hdr"><div class="wrap"><a class="brand" href="index.html" aria-label="{e(SHORT)} home"><img src="assets/poucher-lockup-dark.svg" width="{LW}" height="{LH}" alt="Poucher Law: {e(NAME)}"></a>
-<nav class="nav" aria-label="Main">{items}</nav><div class="hdr-cta">{btn_call("sm",PHONE)}</div>
+<nav class="nav" aria-label="Main">{items}</nav><div class="hdr-cta"><div class="fs" role="group" aria-label="Text size"><button type="button" data-fs="0" aria-pressed="true" aria-label="Standard text size">A</button><button type="button" data-fs="1" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" data-fs="2" aria-pressed="false" aria-label="Largest text">A++</button></div>{btn_call("sm",PHONE)}</div>
 <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><span></span><span></span><span></span></button></div></header>
-<nav class="mnav" id="mnav" aria-label="Mobile" aria-hidden="true"><a href="index.html">Home</a>{"".join(f'<a href="{f}">{t}</a>' for f,t in NAV)}<div class="ctas">{btn_call("lt")}{btn_consult("lt ghost")}</div><p class="status-wrap">{STATUS}</p></nav>'''
+<nav class="mnav" id="mnav" aria-label="Mobile" aria-hidden="true"><a href="index.html">Home</a>{"".join(f'<a href="{f}">{t}</a>' for f,t in NAV)}<div class="ctas">{btn_call("lt")}{btn_consult("lt ghost")}</div><p class="status-wrap">{STATUS}</p><div class="fs-m"><span>Text size</span><div class="fs" role="group" aria-label="Text size"><button type="button" data-fs="0" aria-pressed="true" aria-label="Standard text size">A</button><button type="button" data-fs="1" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" data-fs="2" aria-pressed="false" aria-label="Largest text">A++</button></div></div></nav>'''
 def hours_table(): return '<table class="hours"><caption class="sr">Office hours (Eastern Time)</caption>'+''.join(f'<tr data-d="{n}"><th scope="row">{d}</th><td>{t}</td></tr>' for n,d,t,a,b in HOURS)+'</table>'
 def footer():
     pages=''.join(f'<li><a href="{f}">{t}</a></li>' for f,t in [('index.html','Home')]+NAV)
