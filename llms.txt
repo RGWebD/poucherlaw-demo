@@ -1,0 +1,34 @@
+# Allen L. Poucher, Jr., P.A.
+
+> A law office in historic Riverside, Jacksonville, Florida (Google category: Attorney). Elder law, estate and Medicaid planning, VA benefits, probate and guardianship, disability matters and real estate.
+
+Note: this is a design preview by RGWebD. Official site: https://poucherlaw.com/
+
+## Key facts
+- Office: 2257 Riverside Ave, Jacksonville, FL 32204 (geo 30.3103758, -81.6856287); entrance is a white gate with the firm’s sign
+- Phone: (904) 389-2200
+- Email (their website): admin@poucherlaw.com
+- Hours (Eastern): Monday–Thursday 9 AM–5 PM; closed Friday, Saturday and Sunday
+- Their website: "Please be advised that our law practice is closed on Fridays."
+- Initial consultation at no cost, per their contact page
+- Attorney: Allen L. Poucher, Jr.. Juris Doctor, University of Florida; Bachelor of Science, University of Southern California (as listed on their website)
+- Allen L. Poucher, Jr. is accredited by the VA to represent veterans, surviving spouses and their families (their Veterans Services page)
+- Accessibility: wheelchair-accessible entrance, parking lot and restroom (Google listing)
+- Social (linked from their website): https://www.facebook.com/poucherlaw/ · https://twitter.com/PoucherLaw
+
+## Practice areas (from their website)
+- Elder Law: Elder Law Documents; Long Term Care Planning and Guidance; Estate Planning; Medicaid Planning and Qualifications; Veteran Benefits and Qualifications
+- Estate Planning, Probate & Guardianship: Early Estate Planning; Transitional Estate Planning; Guardianship and Disabilities; Special Needs and Disabilities Trusts; Wills, Trusts, Advanced Directives and Comprehensive Estate Planning; Probate of Estates
+- Disability Litigation: Veterans Benefits Appeals; Medicaid Application and Appeals (fair hearing); Social Security Disability
+- Real Estate: Real estate closings; Real Estate Litigation and Clearing of Title; Eminent Domain; Investor Representation
+
+## Pages
+- [Poucher Law](https://rgwebd.github.io/poucherlaw-demo/)
+- [Practice Areas](https://rgwebd.github.io/poucherlaw-demo/practice-areas.html)
+- [Veterans Services & VA Benefits](https://rgwebd.github.io/poucherlaw-demo/veterans.html)
+- [About Allen L. Poucher, Jr.](https://rgwebd.github.io/poucherlaw-demo/about.html)
+- [Contact](https://rgwebd.github.io/poucherlaw-demo/contact.html)
+
+## Notice
+The hiring of a lawyer is an important decision that should not be based solely upon advertisements. Before you decide, ask us to send you free written information about our qualifications and experience.
+The information on this website is for general information only and is not legal advice. Contacting the firm through this website, by email or by phone does not create an attorney-client relationship. Please don’t send confidential information until you have spoken with an attorney.
