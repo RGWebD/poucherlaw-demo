@@ -25,6 +25,12 @@ function setNav(o){bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-labe
 bg&&bg.addEventListener('click',()=>setNav(bg.getAttribute('aria-expanded')!=='true'));
 mn&&$$('a',mn).forEach(a=>a.addEventListener('click',()=>setNav(false)));
 d.addEventListener('keydown',e=>{if(e.key==='Escape'&&mn&&mn.classList.contains('open'))setNav(false)});
+/* practice-areas dropdown + mobile accordion */
+$$('.dd').forEach(dd=>{const b=$('.dd-btn',dd);const set=o=>{dd.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+ b.addEventListener('click',e=>{e.stopPropagation();set(!dd.classList.contains('open'))});
+ d.addEventListener('click',e=>{if(!dd.contains(e.target))set(false)});dd.addEventListener('keydown',e=>{if(e.key==='Escape'){set(false);b.focus()}});
+ dd.addEventListener('mouseleave',()=>set(false))});
+$$('.acc').forEach(b=>{const p=d.getElementById(b.getAttribute('aria-controls'));b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',o);p.hidden=!o})});
 /* split headings */
 $$('.split-h').forEach(h=>{let i=0;const wrapW=()=>{const o=d.createElement('span');o.className='w';const s=d.createElement('span');s.style.setProperty('--wi',i++);o.appendChild(s);return [o,s]};
  const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=d.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.appendChild(d.createTextNode(w));return}const [o,s]=wrapW();s.textContent=w;f.appendChild(o)});c.replaceWith(f)}else if(c.nodeType===1&&!c.classList.contains('sr')&&c.tagName!=='BR'){if(c.classList.contains('keep'))
@@ -55,10 +61,10 @@ const RD=$('#river-data');if(RD){const data=JSON.parse(RD.textContent),NS='http:
    const a=data[i];$('[data-f=ic]',card).innerHTML=a.icon;$('[data-f=when]',card).textContent=a.when;$('[data-f=name]',card).textContent=a.name;$('[data-f=sum]',card).textContent=a.sum;
    $('[data-f=areas]',card).innerHTML='';a.areas.forEach(x=>{const li=d.createElement('li');li.textContent=x;$('[data-f=areas]',card).appendChild(li)});
    const q=$('[data-f=q]',card);if(a.q){q.hidden=false;$('span',q).textContent='“'+a.q+'”';$('small',q).textContent='From the firm’s '+a.src.toLowerCase()}else q.hidden=true;
-   $('[data-f=go]',card).href='contact.html?topic='+a.key+'#consult';card.setAttribute('aria-labelledby',tabs[i].id);w.dataset.sel=i;
+   $('[data-f=go]',card).href='contact.html?topic='+a.area+'#consult';const mo=$('[data-f=more]',card);if(mo){mo.href='practice-areas/'+a.area+'.html';$('span',mo).textContent='More on '+a.aname}card.setAttribute('aria-labelledby',tabs[i].id);w.dataset.sel=i;
    if(!RM){card.classList.remove('swap');void card.offsetWidth;card.classList.add('swap')}travel(T[i]*L)}
   tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(i));t.addEventListener('keydown',e=>{const m={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(m){e.preventDefault();sel((i+m+tabs.length)%tabs.length,true)}else if(e.key==='Home'){e.preventDefault();sel(0,true)}else if(e.key==='End'){e.preventDefault();sel(tabs.length-1,true)}})});
-  layout();addEventListener('resize',layout);sel(0)})}
+  layout();addEventListener('resize',layout);const st=new URLSearchParams(location.search).get('stage'),si=data.findIndex(x=>x.key===st);sel(si>=0?si:0)})}
 /* kitchen-table checklist */
 $$('.clist').forEach(c=>{const bx=$$('input[type=checkbox]',c),n=$('[data-cl=n]',c),bar=$('.cl-bar',c),mail=$('[data-cl=mail]',c);
  function upd(){const k=bx.filter(b=>b.checked).length;n.textContent=k;bar.style.setProperty('--cl',(k/bx.length*100).toFixed(0)+'%');c.classList.toggle('done',k===bx.length);
@@ -67,7 +73,7 @@ $$('.clist').forEach(c=>{const bx=$$('input[type=checkbox]',c),n=$('[data-cl=n]'
  bx.forEach(b=>b.addEventListener('change',upd));upd();
  $('[data-cl=print]',c).addEventListener('click',()=>{d.body.classList.add('printlist');print();setTimeout(()=>d.body.classList.remove('printlist'),500)})});
 /* consultation form -> mailto */
-const form=$('#consult-form');if(form){const email=form.dataset.to;const sel=$('#f-topic');const qs=new URLSearchParams(location.search).get('topic');if(qs&&sel&&[...sel.options].some(o=>o.value===qs))sel.value=qs;
+const form=$('#consult-form');if(form){const email=form.dataset.to;const sel=$('#f-topic');let qs=new URLSearchParams(location.search).get('topic');try{const mp=JSON.parse(form.dataset.map||'{}');if(qs&&mp[qs])qs=mp[qs]}catch(e){}if(qs&&sel&&[...sel.options].some(o=>o.value===qs))sel.value=qs;
  form._build=()=>{const v=id=>($('#'+id).value||'').trim();const t=sel.options[sel.selectedIndex];const topic=sel.value?t.textContent:'General question';
   const body=`Name: ${v('f-name')}\nPhone: ${v('f-phone')}\nEmail: ${v('f-email')}\nGood time to call: ${v('f-time')||'Any time Mon–Thu'}\nTopic: ${topic}\n\nAbout my situation (brief, no confidential details):\n${v('f-desc')}\n\nSent from the website consultation form.`;
   return `mailto:${email}?subject=${encodeURIComponent('Consultation request: '+topic)}&body=${encodeURIComponent(body)}`};

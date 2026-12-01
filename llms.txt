@@ -22,12 +22,43 @@ Note: this is a design preview by RGWebD. Official site: https://poucherlaw.com/
 - Disability Litigation: Veterans Benefits Appeals; Medicaid Application and Appeals (fair hearing); Social Security Disability
 - Real Estate: Real estate closings; Real Estate Litigation and Clearing of Title; Eminent Domain; Investor Representation
 
+## Practice area pages
+- [Elder Law](https://rgwebd.github.io/poucherlaw-demo/practice-areas/elder-law.html): Documents, long-term care, Medicaid and VA benefits planning for older adults and their families.
+- [Long-Term Care Planning](https://rgwebd.github.io/poucherlaw-demo/practice-areas/long-term-care-planning.html): Planning ahead for in-home care, assisted living or nursing home costs, before a crisis.
+- [Medicaid Planning & Qualification](https://rgwebd.github.io/poucherlaw-demo/practice-areas/medicaid-planning.html): Planning to qualify for Medicaid long-term care benefits, with the five-year look-back in mind.
+- [Medicaid Applications & Appeals](https://rgwebd.github.io/poucherlaw-demo/practice-areas/medicaid-applications-appeals.html): Medicaid applications and fair-hearing appeals, listed under the firm’s disability litigation.
+- [Estate Planning](https://rgwebd.github.io/poucherlaw-demo/practice-areas/estate-planning.html): Early and transitional estate planning: wills, trusts, advance directives and keeping plans current.
+- [Wills, Trusts & Advance Directives](https://rgwebd.github.io/poucherlaw-demo/practice-areas/wills-trusts-advance-directives.html): The core documents: wills, trusts, durable powers of attorney, healthcare surrogates and living wills.
+- [Special Needs & Disability Trusts](https://rgwebd.github.io/poucherlaw-demo/practice-areas/special-needs-trusts.html): Trusts that support a person with a disability without disqualifying them from government programs.
+- [Guardianship](https://rgwebd.github.io/poucherlaw-demo/practice-areas/guardianship.html): Guardianships for adults who can no longer manage their own affairs, and planning to make one unnecessary.
+- [Probate of Estates](https://rgwebd.github.io/poucherlaw-demo/practice-areas/probate.html): Guiding families through probate after a loss, and planning that can keep an estate out of court.
+- [VA Benefits Planning](https://rgwebd.github.io/poucherlaw-demo/practice-areas/va-benefits.html): VA benefits planning and applications, including pension with aid and attendance, from a VA-accredited attorney.
+- [Veterans Benefits Appeals](https://rgwebd.github.io/poucherlaw-demo/practice-areas/veterans-benefits-appeals.html): Appeals of VA benefits decisions, listed under the firm’s disability litigation.
+- [Social Security Disability](https://rgwebd.github.io/poucherlaw-demo/practice-areas/social-security-disability.html): Social Security Disability matters, part of the firm’s disability law practice.
+- [Real Estate](https://rgwebd.github.io/poucherlaw-demo/practice-areas/real-estate.html): Closings, real estate litigation and clearing of title, eminent domain and investor representation.
+
 ## Pages
 - [Poucher Law](https://rgwebd.github.io/poucherlaw-demo/)
 - [Practice Areas](https://rgwebd.github.io/poucherlaw-demo/practice-areas.html)
+- [Elder Law](https://rgwebd.github.io/poucherlaw-demo/practice-areas/elder-law.html)
+- [Long-Term Care Planning](https://rgwebd.github.io/poucherlaw-demo/practice-areas/long-term-care-planning.html)
+- [Medicaid Planning & Qualification](https://rgwebd.github.io/poucherlaw-demo/practice-areas/medicaid-planning.html)
+- [Medicaid Applications & Appeals](https://rgwebd.github.io/poucherlaw-demo/practice-areas/medicaid-applications-appeals.html)
+- [Estate Planning](https://rgwebd.github.io/poucherlaw-demo/practice-areas/estate-planning.html)
+- [Wills, Trusts & Advance Directives](https://rgwebd.github.io/poucherlaw-demo/practice-areas/wills-trusts-advance-directives.html)
+- [Special Needs & Disability Trusts](https://rgwebd.github.io/poucherlaw-demo/practice-areas/special-needs-trusts.html)
+- [Guardianship](https://rgwebd.github.io/poucherlaw-demo/practice-areas/guardianship.html)
+- [Probate of Estates](https://rgwebd.github.io/poucherlaw-demo/practice-areas/probate.html)
+- [VA Benefits Planning](https://rgwebd.github.io/poucherlaw-demo/practice-areas/va-benefits.html)
+- [Veterans Benefits Appeals](https://rgwebd.github.io/poucherlaw-demo/practice-areas/veterans-benefits-appeals.html)
+- [Social Security Disability](https://rgwebd.github.io/poucherlaw-demo/practice-areas/social-security-disability.html)
+- [Real Estate](https://rgwebd.github.io/poucherlaw-demo/practice-areas/real-estate.html)
 - [Veterans Services & VA Benefits](https://rgwebd.github.io/poucherlaw-demo/veterans.html)
 - [About Allen L. Poucher, Jr.](https://rgwebd.github.io/poucherlaw-demo/about.html)
 - [Contact](https://rgwebd.github.io/poucherlaw-demo/contact.html)
+- [Frequently Asked Questions](https://rgwebd.github.io/poucherlaw-demo/faq.html)
+- [Client Reviews](https://rgwebd.github.io/poucherlaw-demo/reviews.html)
+- [Resources & Glossary](https://rgwebd.github.io/poucherlaw-demo/resources.html)
 
 ## Notice
 The hiring of a lawyer is an important decision that should not be based solely upon advertisements. Before you decide, ask us to send you free written information about our qualifications and experience.
